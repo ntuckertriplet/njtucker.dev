@@ -6,7 +6,7 @@ import switches from "../../../../../public/blog/images/switches.png";
 
 export default function Page() {
   return (
-    <div className="space-y-5 m-6 lg:w-3/4 xl:w-1/2">
+    <article className="blog-article mx-auto w-full max-w-3xl space-y-6 px-6 py-12 md:py-16">
       <h1 className="text-4xl">Homelab on a Shoestring Budget</h1>
       <p>
         Homelab-ing is a very fun hobby for any budget and skill level. If it's
@@ -41,10 +41,9 @@ export default function Page() {
         than can fit in the HP and I would expand my storage by 15 slots!
       </p>
       <Image
-        width={1000}
-        height={0}
         src={storage}
         alt="my shared storage array"
+        sizes="(max-width: 768px) calc(100vw - 3rem), 720px"
         className="mx-auto"
       />
       <h1 className="text-3xl">Compute/Virtualization</h1>
@@ -56,10 +55,9 @@ export default function Page() {
         works more than adequately for my use case.
       </p>
       <Image
-        width={1000}
-        height={0}
         src={proxmox}
         alt="a screenshot of my proxmox cluster setup"
+        sizes="(max-width: 768px) calc(100vw - 3rem), 720px"
         className="mx-auto"
       />
       <p>
@@ -81,10 +79,9 @@ export default function Page() {
         are ever utilized at a time.
       </p>
       <Image
-        width={1000}
-        height={0}
         src={compute}
         alt="my Dell compute nodes"
+        sizes="(max-width: 768px) calc(100vw - 3rem), 720px"
         className="mx-auto"
       />
       <h1 className="text-3xl">Moving packets from one place to another</h1>
@@ -110,10 +107,9 @@ export default function Page() {
         is 40 Gb capable.
       </p>
       <Image
-        width={1000}
-        height={0}
         src={switches}
         alt="network switches"
+        sizes="(max-width: 768px) calc(100vw - 3rem), 720px"
         className="mx-auto"
       />
       <h1 className="text-3xl">Oh yeah, how is all this stored and run?</h1>
@@ -131,6 +127,6 @@ export default function Page() {
         can safely power off and unmount all storage so the repair process is
         much more minimal.
       </p>
-    </div>
+    </article>
   );
 }

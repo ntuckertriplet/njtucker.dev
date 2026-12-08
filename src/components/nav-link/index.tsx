@@ -3,14 +3,15 @@ import Link from "next/link";
 type NavLinkProps = {
   title: string;
   href: string;
+  className?: string;
 };
 
-const NavLink = ({ title, href }: NavLinkProps) => {
+const NavLink = ({ title, href, className = "" }: NavLinkProps) => {
   return (
-    <li>
+    <li className={className}>
       <Link
         href={href}
-        className="block py-2 pl-3 pr-4 rounded md:bg-transparent"
+        className="block rounded-full px-3 py-2 transition hover:bg-white hover:text-stone-950"
       >
         {title}
       </Link>

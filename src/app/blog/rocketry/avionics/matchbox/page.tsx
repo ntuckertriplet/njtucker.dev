@@ -4,15 +4,14 @@ import matchbox from "../../../../../../public/blog/images/matchbox/matchbox.png
 
 export default function Page() {
   return (
-    <div className="space-y-5 m-6 lg:w-3/4 xl:w-1/2">
+    <article className="blog-article mx-auto w-full max-w-3xl space-y-6 px-6 py-12 md:py-16">
       <h1 className="text-3xl">
         Matchbox, an igniter and remote launch stand computer
       </h1>
       <Image
-        width={600}
-        height={0}
         src={matchbox}
         alt="Matchbox launch stand computer"
+        sizes="(max-width: 768px) calc(100vw - 3rem), 720px"
         className="mx-auto"
       />
       <p>
@@ -48,6 +47,6 @@ export default function Page() {
         conform to the bread-based punnery of the mainline flight computers, but
         I think this is worth an exception.
       </p>
-    </div>
+    </article>
   );
 };

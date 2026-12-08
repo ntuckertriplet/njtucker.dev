@@ -1,3 +1,90 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f5f4ef;
+  color: #1c1917;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #d97706;
+  color: white;
+}
+
+.blog-article {
+  color: #57534e;
+  font-size: 1.0625rem;
+  line-height: 1.85;
+}
+
+.blog-article h1,
+.blog-article h2,
+.blog-article h3,
+.blog-article h4 {
+  color: #1c1917;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.blog-article h1 {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  margin-bottom: 2rem;
+}
+
+.blog-article h2 {
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  margin-top: 3rem;
+}
+
+.blog-article h3 {
+  font-size: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.blog-article h4 {
+  font-size: 1.25rem;
+  margin-top: 2rem;
+}
+
+.blog-article p {
+  margin-block: 1.25rem;
+}
+
+.blog-article a {
+  color: #a16207;
+  text-decoration: underline;
+  text-decoration-color: #d6d3d1;
+  text-underline-offset: 3px;
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+
+.blog-article a:hover {
+  color: #78350f;
+  text-decoration-color: currentColor;
+}
+
+.blog-article img {
+  height: auto;
+  max-width: 100%;
+  border-radius: 1rem;
+}
+
+.blog-article ol,
+.blog-article ul {
+  margin-block: 1.5rem;
+  padding-left: 1.5rem;
+}
+
+.blog-article li {
+  padding-left: 0.25rem;
+}

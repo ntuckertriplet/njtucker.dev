@@ -232,6 +232,14 @@ export const getResumeInfo = () => {
     ],
     education: [
       {
+        institution: "University of Iowa",
+        area: "Finance/Business",
+        studyType: "Masters of Finance, Masters of Business Administration",
+        startDate: "2027-01-20",
+        endDate: "",
+        gpa: "3.34",
+      },
+      {
         institution: "Iowa State University",
         area: "Software Engineering",
         studyType: "Bachelor of Science",

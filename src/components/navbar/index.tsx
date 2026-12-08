@@ -3,17 +3,24 @@ import NavLink from "../nav-link";
 
 const NavBar = () => {
   return (
-    <nav className="bg-neutral-100 w-full z-20 border-b border-gray-200">
-      <div className="lg:w-1/2 flex mx-auto">
-        <div
-          className="items-center justify-between w-full flex md:order-1"
-          id="navbar-sticky"
+    <nav className="relative z-20 w-full border-b border-stone-200/80 bg-[#f5f4ef]/95">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-6">
+        <Link
+          href="/"
+          className="py-5 text-sm font-black uppercase tracking-[0.16em] text-stone-950"
         >
-          <ul className="flex p-0 md:p-2 lg:pt-4 font-medium border border-gray-100 rounded-lg bg-neutral-100 md:flex-row md:space-x-8 md:border-0">
+          NT
+        </Link>
+        <div id="navbar-sticky">
+          <ul className="flex items-center gap-1 text-sm font-semibold text-stone-600">
             <NavLink title="Home" href="/" />
             <NavLink title="Resume" href="/resume" />
             <NavLink title="Blog" href="/blog" />
-            <NavLink title="Bike Visualizer" href="/bike-viz" />
+            <NavLink
+              title="Bike Visualizer"
+              href="/bike-viz"
+              className="hidden sm:block"
+            />
           </ul>
         </div>
       </div>

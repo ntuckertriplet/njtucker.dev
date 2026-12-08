@@ -6,7 +6,7 @@ import wheatley3d from "../../../../../../public/blog/images/wheatley3d.png";
 
 export default function Page() {
   return (
-    <div className="space-y-5 m-6 lg:w-3/4 xl:w-1/2">
+    <article className="blog-article mx-auto w-full max-w-3xl space-y-6 px-6 py-12 md:py-16">
       <h1 className="text-3xl">Disclaimer</h1>
       <p>
         I have no idea what I'm doing when it comes to PCB design. While I think
@@ -21,10 +21,9 @@ export default function Page() {
       <p> But I digress. </p>
       <h2 className="text-3xl">Version 0: Unnamed Breadboard Testbed</h2>
       <Image
-        width={1000}
-        height={0}
         src={breadboard}
         alt="breaboard used for testing"
+        sizes="(max-width: 768px) calc(100vw - 3rem), 720px"
         className="mx-auto"
       />
       <p>
@@ -38,10 +37,9 @@ export default function Page() {
       </p>
       <h2 className="text-3xl">Version 1: Wheatley</h2>
       <Image
-        width={1000}
-        height={0}
         src={wheatley3d}
         alt="3D view of Wheatley"
+        sizes="(max-width: 768px) calc(100vw - 3rem), 720px"
         className="mx-auto"
       />
       <h3 className="text-2xl">Defining Sensors/Requirements</h3>
@@ -148,10 +146,9 @@ export default function Page() {
         )
       </h3>
       <Image
-        width={1000}
-        height={0}
         src={schematic}
         alt="Wheatley Schematic"
+        sizes="(max-width: 768px) calc(100vw - 3rem), 720px"
         className="mx-auto"
       />
       <p>
@@ -205,10 +202,9 @@ export default function Page() {
         )
       </h3>
       <Image
-        width={1000}
-        height={0}
         src={pcb}
         alt="Wheatley Schematic"
+        sizes="(max-width: 768px) calc(100vw - 3rem), 720px"
         className="mx-auto"
       />
       <p>
@@ -228,6 +224,6 @@ export default function Page() {
         with. If it's a failure, I will just make a revision 2 based on the
         results of the first revision.
       </p>
-    </div>
+    </article>
   );
 };

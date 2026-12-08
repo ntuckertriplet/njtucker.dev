@@ -4,8 +4,9 @@ import Layout from "@/components/layout";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Nathan Tucker's Website",
-  description: "Thank you for visiting my site!",
+  title: "Nathan Tucker | Software, Finance & Flight",
+  description:
+    "Software engineer pursuing finance and building flight hardware and aerospace systems.",
 };
 
 export default function RootLayout({
@@ -16,7 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" data-scroll-behavior="smooth">
       <body className="bg-neutral-50">
         <Layout>{children}</Layout>
       </body>

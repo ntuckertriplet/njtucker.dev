@@ -4,7 +4,7 @@ import OpenRocket from "../../../../../public/blog/images/l3/OpenRocket.png";
 
 export default function Page() {
   return (
-    <div className="space-y-5 m-6 lg:w-3/4 xl:w-1/2">
+    <article className="blog-article mx-auto w-full max-w-3xl space-y-6 px-6 py-12 md:py-16">
       <h1 className="text-4xl">
         Getting L3 Certified Part 1: Engineering Design
       </h1>
@@ -77,13 +77,23 @@ export default function Page() {
         Pictured next to the rocket is a reloadable motor case. I used this to
         set the length of the airframe to accomodate the motor and all recovery.
       </p>
-      <Image src={CAD} alt="FreeCAD Rocket" className="mx-auto" />
+      <Image
+        src={CAD}
+        alt="FreeCAD Rocket"
+        sizes="(max-width: 768px) calc(100vw - 3rem), 720px"
+        className="mx-auto"
+      />
       <p>
         To simulate the flight, I used OpenRocket. This made sure the flight
         would be stable and provided estimates for apogee, max mach number,
         Center of Pressure, and Center of Gravity measurements.
       </p>
-      <Image src={OpenRocket} alt="OpenRocket Simulation" className="mx-auto" />
-    </div>
+      <Image
+        src={OpenRocket}
+        alt="OpenRocket Simulation"
+        sizes="(max-width: 768px) calc(100vw - 3rem), 720px"
+        className="mx-auto"
+      />
+    </article>
   );
 }
