@@ -1,38 +1,86 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# njtucker.dev
 
-## Getting Started
+Personal website and portfolio for Nathan Tucker, covering software
+engineering, finance, aerospace, and hands-on technical projects.
 
-First, run the development server:
+<p>
+  <a href="https://www.linkedin.com/in/nathan-tucker-a74286161/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://njtucker.dev">
+    <img src="https://img.shields.io/badge/Personal%20Site-njtucker.dev-1c1917?logo=vercel&logoColor=white" alt="Visit my personal site" />
+  </a>
+</p>
+
+## What's here
+
+- **Home** - overview, selected projects, and current interests.
+- **Resume** - work history, education, and projects.
+- **Blog** - build notes on custom rocket avionics, high-power rocketry, and a
+  homelab.
+- **Bike Visualizer** - compare bicycle frame geometries by overlaying selected
+  models and sizes.
+
+## Tech stack
+
+- Next.js App Router
+- React and TypeScript
+- Tailwind CSS
+- Next.js Image Optimization
+
+## Run locally
+
+Requirements: Node.js 20.9 or later and npm.
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+## Build and run in production
 
-[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+```bash
+npm run build
+npm run start
+```
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
+The production server runs at [http://localhost:3000](http://localhost:3000)
+by default.
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+## Project layout
 
-## Learn More
+```text
+src/
+  app/          App Router pages and layouts
+  components/   Shared navigation, layout, and interactive components
+  lib/
+    geometry/   Bicycle geometry data
+    resume/     Résumé content
+    types/      Shared TypeScript types
+public/
+  blog/         Blog images and downloadable documents
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Updating content
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Edit résumé details in `src/lib/resume/index.ts`.
+- Blog posts are pages under `src/app/blog/`. Add a link and summary to
+  `src/app/blog/page.tsx` when adding a post.
+- Store blog media under `public/blog/`. Use `next/image` and provide an
+  appropriate `sizes` value when adding images to a page.
+- Add or update bicycle data in `src/lib/geometry/index.ts`. Frame dimensions
+  are represented in centimeters and angles in degrees.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## Available commands
 
-## Deploy on Vercel
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Serve the production build |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Note: `npm run lint` currently calls the legacy `next lint` command, which is
+not available in the configured Next.js version.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
