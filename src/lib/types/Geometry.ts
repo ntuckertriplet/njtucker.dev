@@ -1,11 +1,10 @@
 export type Geometry = {
-  frameSize: number;
+  frameSize: number | string;
   seatTubeLength: number;
   topTubeHorizontal: number;
   topTubeActual?: number;
   headTubeAngle: number;
   seatTubeAngle: number;
-  standover: number;
   headTubeLength: number;
   wheelbase: number;
   frontCenter?: number;
